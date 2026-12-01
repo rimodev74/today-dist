@@ -6,10 +6,10 @@
     <description>Auto-updates for Today app</description>
     <!-- Généré par Scripts/release.sh — ne pas éditer à la main. -->
     <item>
-      <title>Version 0.70</title>
-      <pubDate>Tue, 24 Nov 2026 16:20:02 +0100</pubDate>
-      <sparkle:version>69</sparkle:version>
-      <sparkle:shortVersionString>0.70</sparkle:shortVersionString>
+      <title>Version 0.71</title>
+      <pubDate>Tue, 01 Dec 2026 15:19:33 +0100</pubDate>
+      <sparkle:version>70</sparkle:version>
+      <sparkle:shortVersionString>0.71</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <style>
@@ -20,18 +20,21 @@
   p, li { line-height: 1.45; }
   ol, ul { padding-left: 1.2em; }
 </style>
-<h2>Today 0.70</h2>
-<p>Créez une zone d'un clic droit</p>
+<h2>Today 0.71</h2>
+<p>Tous les projets apparaissent dans « Déplacer vers… »</p>
 <ul>
-  <li>Clic droit dans la barre latérale ▸ Nouvelle zone (ou Nouveau projet).</li>
-  <li>Le bouton « Nouveau projet » en bas de la barre latérale ne crée plus que des projets.</li>
+  <li>Un projet sans liste y figure désormais, avec « Sans liste » pour y rattacher la tâche.</li>
+  <li>Deux projets du même nom restent distincts, et le menu suit la barre latérale : mêmes zones, même ordre.</li>
+  <li>Tous les projets apparaissent dans « Déplacer vers… »</li>
+  <li>Merge commit '85a60ba' into claude/project-list-incomplete-4551c1</li>
+  <li>Merge pull request #1 from rimodev74/claude/tasks-by-project-filtering-500232</li>
 </ul>
       ]]></description>
       <enclosure
-        url="https://github.com/rimodev74/today-dist/releases/download/v0.70/Today-release.dmg"
-        length="5675540"
+        url="https://github.com/rimodev74/today-dist/releases/download/v0.71/Today-release.dmg"
+        length="5682433"
         type="application/octet-stream"
-        sparkle:edSignature="INhWRfNKKWTQ8BcOmeBUayuqfKiimp/nFhEthmpD36qUG6aO36LBHRoNiz/q9fFF8I/gAygtfvzdB6kkXrllAQ==" />
+        sparkle:edSignature="twXrUsQM9wP/sO+HLQ/FFtPGtb21FSwqyZTjYA1dmp7agmqZOyeLodYSVEot+sn/6iq1LzM0Qlw6QTtrQbRbCA==" />
     </item>
   </channel>
 </rss>
