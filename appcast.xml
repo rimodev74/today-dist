@@ -6,10 +6,10 @@
     <description>Auto-updates for Today app</description>
     <!-- Généré par Scripts/release.sh — ne pas éditer à la main. -->
     <item>
-      <title>Version 0.73</title>
-      <pubDate>Thu, 03 Dec 2026 19:08:02 +0100</pubDate>
-      <sparkle:version>72</sparkle:version>
-      <sparkle:shortVersionString>0.73</sparkle:shortVersionString>
+      <title>Version 0.74</title>
+      <pubDate>Fri, 04 Dec 2026 01:33:24 +0100</pubDate>
+      <sparkle:version>73</sparkle:version>
+      <sparkle:shortVersionString>0.74</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description><![CDATA[
 <style>
@@ -20,29 +20,17 @@
   p, li { line-height: 1.45; }
   ol, ul { padding-left: 1.2em; }
 </style>
-<h2>Today 0.73</h2>
-<p>Plus fluide et plus fiable.</p>
+<h2>Today 0.74</h2>
+<p>Un glisser-déposer plus net.</p>
 <ul>
-  <li>- Une tâche liée à un rappel, cochée depuis la capsule ou par Claude, ne se décoche plus toute seule.</li>
-  <li>- La coche se déplace en un seul mouvement, et un second clic l'inverse au lieu d'être ignoré.</li>
-  <li>- Le glisser des en-têtes et des tâches sur une liste est le même que sur les autres pages.</li>
-  <li>- Échap ferme toujours ce qui est au-dessus, et referme une tâche ouverte depuis n'importe où.</li>
-  <li>- Déplacer une en-tête vers une autre liste retire bien la pastille de projet de ses tâches.</li>
-  <li>Zones : enregistrement après le dépliant, comme le reste</li>
-  <li>Reprend la ligne publiée 0.72 (zones, schéma 9.0.0)</li>
-  <li>Échap : un arbitre, un ordre</li>
-  <li>Rangement : capsule et Réglages découpés, CLAUDE.md à jour</li>
-  <li>La page d'une liste glisse sur le moteur commun</li>
-  <li>Politique d'enregistrement : un geste écrit quand il est retombé</li>
-  <li>La coche en une seule transaction</li>
-  <li>Une seule commande « cocher » (TaskCompletion)</li>
+  <li>- Une tâche lâchée se pose directement à sa place, sans rebondir.</li>
 </ul>
       ]]></description>
       <enclosure
-        url="https://github.com/rimodev74/today-dist/releases/download/v0.73/Today-release.dmg"
-        length="5696473"
+        url="https://github.com/rimodev74/today-dist/releases/download/v0.74/Today-release.dmg"
+        length="5709143"
         type="application/octet-stream"
-        sparkle:edSignature="aCxdFVqZUPvJb8flZFd+pNOL4tNWGyf2aBGzx88pIL1v6hK0/FhBxGM+x5Yis52wtKMSeHSXYVTucatHUvXeDA==" />
+        sparkle:edSignature="LFBGb+e1Y4B56T4UBhLHq0FSW15lK4tHCnMa2EX5rCzEjdzIS0apBYM+xW3jmTEdbPgwjS1CWhUFDMms8J+ZBg==" />
     </item>
   </channel>
 </rss>
